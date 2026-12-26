@@ -21,8 +21,21 @@ time.sleep(1) # Wait for 1 second to ensure the copy command is completed
 # Step 4: Retrieve the text from the clipboard and store it in a variable
 chat_history = pyperclip.paste()
 
-# Print the copied text to verify
+# Step 5: Print the copied text to verify
 print(chat_history)
 
+# Step 6: Generate the response using Gemini
 response = generate_response(chat_history)
 print(response)
+pyperclip.copy(response)
+
+# Step 7: Click at coordinates (1045, 975)
+pyautogui.click(1045, 975)
+time.sleep(1) # Wait for 1 second to ensure the click is registered
+
+# Step 8: Paste the text
+pyautogui.hotkey('ctrl', 'v')
+time.sleep(1) # Wait for 1 second to ensure the paste command is completed
+
+# Step 9: Press Enter
+pyautogui.press('enter')
