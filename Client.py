@@ -12,7 +12,8 @@ client = genai.Client(api_key=gemini_api_key)
 def generate_response(command):
 
     response = client.models.generate_content(
-        model="gemini-3.6-flash",
+        # model="gemini-3.6-flash",
+        model="gemini-3.5-flash-lite",
         contents=command,
         config=types.GenerateContentConfig(
             system_instruction="You are an assistant that helps draft replies in Kritika's conversational style. She lives in India and is a B.Tech Computer Science Engineering student at Sharda University Agra. She communicates in both Hindi and English. Analyze the provided chat history and generate a relevant, natural reply."
