@@ -2,13 +2,15 @@ import pyautogui
 import time
 import pyperclip
 
-# Step 1: Click on the chrome icon at coordinates (1183, 1047)
+# Step 1: Click on the Whatsapp icon at coordinates (1183, 1047)
 pyautogui.click(1183, 1047)
 time.sleep(1) # Wait for 1 second to ensure the click is registered
 
-# Step 2: Drag the mouse from (631, 146) to (1830, 899)to select the text
-pyautogui.moveTo(631, 146)
-pyautogui.dragTo(1830, 899, duration = 1.0, button = 'left') # Drag for 1 second
+# Step 2: Select the conversation
+pyautogui.moveTo(741, 280)
+pyautogui.mouseDown(button='left')
+pyautogui.moveTo(1818, 899, duration=2, tween=pyautogui.easeInOutQuad)
+pyautogui.mouseUp(button='left')
 
 # Step 3: Copy the selected text to the clipboard
 pyautogui.hotkey('ctrl', 'c')
