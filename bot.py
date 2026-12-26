@@ -14,6 +14,7 @@ pyautogui.mouseUp(button='left')
 
 # Step 3: Copy the selected text to the clipboard
 pyautogui.hotkey('ctrl', 'c')
+pyautogui.click(1138, 481)
 time.sleep(1) # Wait for 1 second to ensure the copy command is completed
 
 # Step 4: Retrieve the text from the clipboard and store it in a variable
