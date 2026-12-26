@@ -1,3 +1,4 @@
+from Client import generate_response
 import pyautogui
 import time
 import pyperclip
@@ -18,7 +19,10 @@ pyautogui.click(1138, 481)
 time.sleep(1) # Wait for 1 second to ensure the copy command is completed
 
 # Step 4: Retrieve the text from the clipboard and store it in a variable
-text = pyperclip.paste()
+chat_history = pyperclip.paste()
 
 # Print the copied text to verify
-print(text)
+print(chat_history)
+
+response = generate_response(chat_history)
+print(response)
